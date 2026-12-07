@@ -1,4 +1,4 @@
-Video Presentation: Pending upload.
+Video Presentation: https://youtu.be/pu20xwQ5els
 
 Finance Capstone Project
 ISM2411 - Python for Business
